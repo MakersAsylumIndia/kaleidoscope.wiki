@@ -5,6 +5,7 @@
    * [kaleidoscope_01-mirror_3nos.dxf](https://github.com/MakersAsylumIndia/kaleidoscope/blob/main/DXF/kaleidoscope_01-mirror_3nos.dxf) : three pieces, 2 mm thick MIRROR acrylic
 * Elastic bands
 * Glitter pieces, tissue paper, small beads, small electronic parts etc.
+* A piece of emery paper / sand paper
 
 ## TOOLS REQUIRED
 * Laser cutter
