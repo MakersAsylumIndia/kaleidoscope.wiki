@@ -13,7 +13,7 @@
 13. Twist and turn the kaleidoscope and have fun.
 14. Also, try and customize your kaleidoscope - let your imagination run wild.
 
-![final render of kleidoscope assembly](https://github.com/MakersAsylumIndia/kaleidoscope/raw/main/renders/kaleidoscope_01.png)
+![final render of kleidoscope assembly](https://github.com/MakersAsylumIndia/kaleidoscope/blob/main/renders/kaleidoscope_01.png)
 
 ![final image of kleidoscope assembly](https://github.com/MakersAsylumIndia/kaleidoscope/blob/main/images/kaleidoscope_03.jpg)
  
